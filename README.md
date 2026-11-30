@@ -47,12 +47,12 @@ Total: **8,520** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-09-30 | 1 | 0 | 0 | 0 | 1 | 5 |
-| 90d | 2026-08-31 | 1 | 0 | 0 | 0 | 1 | 6 |
-| last180d | 2026-06-02 | 11 | 0 | 0 | 4 | 1 | 127 |
-| 360d | 2025-12-04 | 17 | 0 | 0 | 8 | 1 | 244 |
-| last720d | 2024-12-09 | 17 | 0 | 0 | 8 | 1 | 244 |
+| 30d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-01 | 1 | 0 | 0 | 0 | 1 | 5 |
+| 90d | 2026-09-01 | 1 | 0 | 0 | 0 | 1 | 6 |
+| last180d | 2026-06-03 | 10 | 0 | 0 | 4 | 1 | 89 |
+| 360d | 2025-12-05 | 17 | 0 | 0 | 8 | 1 | 244 |
+| last720d | 2024-12-10 | 17 | 0 | 0 | 8 | 1 | 244 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rura lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:45:04Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:20:44Z._
