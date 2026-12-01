@@ -14,13 +14,13 @@ x install rura
 
 ## Code insight
 
-Total: **8,520** lines of code across **42** files in the top 5 languages.
+Total: **8,519** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 8,078 | 100 | 1,116 | 34 |
 | Yaml | 305 | 84 | 18 | 3 |
-| Toml | 73 | 9 | 11 | 2 |
+| Toml | 72 | 9 | 11 | 2 |
 | Svg | 64 | 1 | 1 | 1 |
 | Markdown | 0 | 346 | 166 | 2 |
 
@@ -32,7 +32,7 @@ Total: **8,520** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.14.0` (2026-11-07)
-- **Last commit**: 2026-11-07
+- **Last commit**: 2026-11-30
 - **Assets in release**: 23
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **8,520** lines of code across **42** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 244
+- **Releases**: 17 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 245
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-01 | 1 | 0 | 0 | 0 | 1 | 5 |
-| 90d | 2026-09-01 | 1 | 0 | 0 | 0 | 1 | 6 |
-| last180d | 2026-06-03 | 10 | 0 | 0 | 4 | 1 | 89 |
-| 360d | 2025-12-05 | 17 | 0 | 0 | 8 | 1 | 244 |
-| last720d | 2024-12-10 | 17 | 0 | 0 | 8 | 1 | 244 |
+| 30d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-02 | 1 | 0 | 0 | 0 | 1 | 6 |
+| 90d | 2026-09-02 | 1 | 0 | 0 | 0 | 1 | 7 |
+| last180d | 2026-06-04 | 10 | 0 | 0 | 4 | 1 | 90 |
+| 360d | 2025-12-06 | 17 | 0 | 0 | 8 | 1 | 245 |
+| last720d | 2024-12-11 | 17 | 0 | 0 | 8 | 1 | 245 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rura lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:20:44Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:59:45Z._
