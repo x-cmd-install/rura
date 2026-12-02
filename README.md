@@ -14,15 +14,15 @@ x install rura
 
 ## Code insight
 
-Total: **8,519** lines of code across **42** files in the top 5 languages.
+Total: **8,943** lines of code across **44** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,078 | 100 | 1,116 | 34 |
+| Rust | 8,502 | 105 | 1,184 | 36 |
 | Yaml | 305 | 84 | 18 | 3 |
 | Toml | 72 | 9 | 11 | 2 |
 | Svg | 64 | 1 | 1 | 1 |
-| Markdown | 0 | 346 | 166 | 2 |
+| Markdown | 0 | 350 | 166 | 2 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **8,519** lines of code across **42** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.14.0` (2026-11-07)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 346 · **Forks**: 5 · **Open issues**: 9 · **Contributors**: 1
+- **Stars**: 347 · **Forks**: 5 · **Open issues**: 9 · **Contributors**: 1
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 245
+- **Releases**: 17 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 1 · **Commits**: 247
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-02 | 1 | 0 | 0 | 0 | 1 | 6 |
-| 90d | 2026-09-02 | 1 | 0 | 0 | 0 | 1 | 7 |
-| last180d | 2026-06-04 | 10 | 0 | 0 | 4 | 1 | 90 |
-| 360d | 2025-12-06 | 17 | 0 | 0 | 8 | 1 | 245 |
-| last720d | 2024-12-11 | 17 | 0 | 0 | 8 | 1 | 245 |
+| 30d | 2026-11-02 | 1 | 0 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-03 | 1 | 0 | 0 | 0 | 1 | 8 |
+| 90d | 2026-09-03 | 1 | 0 | 0 | 0 | 1 | 9 |
+| last180d | 2026-06-05 | 10 | 0 | 0 | 3 | 1 | 92 |
+| 360d | 2025-12-07 | 17 | 0 | 0 | 8 | 1 | 247 |
+| last720d | 2024-12-12 | 17 | 0 | 0 | 8 | 1 | 247 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rura lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:59:45Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:00:16Z._
