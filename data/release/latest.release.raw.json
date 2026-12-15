@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1776628,
       "digest": "sha256:44d38c3ef7cef6713e716d531c71b7cd95f7c87c543925f177241ffe868487b1",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-07T11:44:01Z",
       "updated_at": "2026-11-07T11:44:02Z",
       "browser_download_url": "https://github.com/tlipinski/rura/releases/download/v1.14.0/rura-aarch64-pc-windows-msvc.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:e89eb8a4208080e4f7fc3538acaa5679e291d386d5049ac00168d59352aa3868",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-07T11:44:01Z",
       "updated_at": "2026-11-07T11:44:01Z",
       "browser_download_url": "https://github.com/tlipinski/rura/releases/download/v1.14.0/rura-aarch64-pc-windows-msvc.zip.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 1791354,
       "digest": "sha256:8c36715c2a81910490760356d994dfee70e54741aa58f032678d9b652e864ddc",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-07T11:44:02Z",
       "updated_at": "2026-11-07T11:44:02Z",
       "browser_download_url": "https://github.com/tlipinski/rura/releases/download/v1.14.0/rura-x86_64-pc-windows-msvc.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:022e15c35684515aebd28c561922c9afa93494d75139fa51bfec9f5dce76d558",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-07T11:44:02Z",
       "updated_at": "2026-11-07T11:44:02Z",
       "browser_download_url": "https://github.com/tlipinski/rura/releases/download/v1.14.0/rura-x86_64-pc-windows-msvc.zip.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1378248,
       "digest": "sha256:281d30709313c1260e398c231f3b8c3083f091b88b4965694a569086ee733106",
-      "download_count": 160,
+      "download_count": 162,
       "created_at": "2026-11-07T11:44:02Z",
       "updated_at": "2026-11-07T11:44:03Z",
       "browser_download_url": "https://github.com/tlipinski/rura/releases/download/v1.14.0/rura-x86_64-unknown-linux-gnu.tar.xz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1456888,
       "digest": "sha256:9782d6d779ca39bfc275afbbca4cb8b76a20ade7e4775646bb7589d8fb7753a3",
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2026-11-07T11:44:02Z",
       "updated_at": "2026-11-07T11:44:03Z",
       "browser_download_url": "https://github.com/tlipinski/rura/releases/download/v1.14.0/rura-x86_64-unknown-linux-musl.tar.xz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1161808,
       "digest": "sha256:e2d57c3740e020e4ada268b7572e5b9cc5e008188926fdd3267dae6870b82173",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-07T11:44:03Z",
       "updated_at": "2026-11-07T11:44:03Z",
       "browser_download_url": "https://github.com/tlipinski/rura/releases/download/v1.14.0/rura_1.14.0-1_arm64.deb"
