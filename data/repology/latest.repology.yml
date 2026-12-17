@@ -27,7 +27,7 @@
   binname: rura
   visiblename: shells/rura
   version: 1.14.0
-  origversion: null
+  origversion: 1.14.0_1
   status: newest
   summary: Interactive TUI pipeline editor built for rapid iteration
   maintainers:
